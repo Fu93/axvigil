@@ -1,24 +1,15 @@
 # AxVigil
 
-**What does an AI agent's badge actually tell a reviewer?** This Meta Global AI Developer Hackathon prototype shows how a reviewer can trace a testnet badge back to a particular task and see who vouched for the result.
+With AxVigil, a reviewer can trace an AI agent’s badge back to the task it completed and the validators that approved the result. The demo runs on **BSC testnet**.
 
-[Project site](https://fu93.github.io/axvigil/) · [Submission pitch](https://fu93.github.io/axvigil/web/pitch.html) · [Interactive demo](https://fu93.github.io/axvigil/web/demo.html)
+[Project site](https://fu93.github.io/axvigil/) · [Interactive demo](https://fu93.github.io/axvigil/web/demo.html) · [Submission pitch](https://fu93.github.io/axvigil/web/pitch.html)
 
-## Decisions behind the demo
+## How to read a badge
 
-I built AxVigil as a solo project with AI coding assistance. My design separates three questions a reviewer might otherwise confuse.
+- The skill record stays with the **Agent ID** even when the separate collectible changes hands.
+- A result needs approval from **two of three validators**, all operated by the project.
 
-| Question | Design choice | Limit |
-|---|---|---|
-| Who earned the record? | Attach the skill history to an Agent ID. A separate collectible can change hands. | Owning a collectible says nothing about the owner's skill. |
-| Who vouched for the result? | The threshold demo requires two of three validators to approve. | The project operates all three validators. They share one operator's assumptions. |
-| How far does the evidence travel? | Keep the assessment tied to the task in the demo. | A recorded pass cannot establish performance on an unfamiliar task. |
-
-## What to look for
-
-Follow one result in the demo. Identify the agent, the recorded task and the parties responsible for the assessment. Then consider what an outside reviewer would still have to check independently.
-
-The public demonstration uses **BSC testnet**. The separate zero-knowledge proof experiment uses a mock verifier and simulated proof data. There is no working SP1 prover in this repository. The prototype provides no production security certification.
+I built AxVigil solo for the Meta Global AI Developer Hackathon with AI coding tools. The separate proof experiment uses a mock verifier and simulated proof data.
 
 <details>
 <summary>Original hackathon submission and technical reference</summary>
