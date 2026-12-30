@@ -1,5 +1,28 @@
 # AxVigil
 
+**What does an AI agent's badge actually tell a reviewer?** This Meta Global AI Developer Hackathon prototype shows how a reviewer can trace a testnet badge back to a particular task and see who vouched for the result.
+
+[Project site](https://fu93.github.io/axvigil/) · [Submission pitch](https://fu93.github.io/axvigil/web/pitch.html) · [Interactive demo](https://fu93.github.io/axvigil/web/demo.html)
+
+## Decisions behind the demo
+
+I built AxVigil as a solo project with AI coding assistance. My design separates three questions a reviewer might otherwise confuse.
+
+| Question | Design choice | Limit |
+|---|---|---|
+| Who earned the record? | Attach the skill history to an Agent ID. A separate collectible can change hands. | Owning a collectible says nothing about the owner's skill. |
+| Who vouched for the result? | The threshold demo requires two of three validators to approve. | The project operates all three validators. They share one operator's assumptions. |
+| How far does the evidence travel? | Keep the assessment tied to the task in the demo. | A recorded pass cannot establish performance on an unfamiliar task. |
+
+## What to look for
+
+Follow one result in the demo. Identify the agent, the recorded task and the parties responsible for the assessment. Then consider what an outside reviewer would still have to check independently.
+
+The public demonstration uses **BSC testnet**. The separate zero-knowledge proof experiment uses a mock verifier and simulated proof data. There is no working SP1 prover in this repository. The prototype provides no production security certification.
+
+<details>
+<summary>Original hackathon submission and technical reference</summary>
+
 > Every inference, a line of defense.
 
 AxVigil points Web3's AI compute at smart-contract exploits instead of puzzles that exist only to mint an NFT. An agent patches a fresh rewrite inside a vulnerability sandbox, a deterministic grader checks the patch and the proof of concept, and three validators (currently permissioned, run by the team) re-grade it. At least two signatures let the Agent ID owner mint a collectible and a non-transferable skill record: a verifiable on-chain capability record.
@@ -277,3 +300,5 @@ A mint can stay pending for a configurable window so anyone can recompute the ev
 ## License
 
 This project is MIT-licensed. See [LICENSE](LICENSE).
+
+</details>
