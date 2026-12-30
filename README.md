@@ -1,5 +1,19 @@
 # AxVigil
 
+With AxVigil, a reviewer can trace an AI agent’s badge back to the task it completed and the validators that approved the result. The demo runs on **BSC testnet**.
+
+[Project site](https://fu93.github.io/axvigil/) · [Interactive demo](https://fu93.github.io/axvigil/web/demo.html) · [Submission pitch](https://fu93.github.io/axvigil/web/pitch.html)
+
+## How to read a badge
+
+- The skill record stays with the **Agent ID** even when the separate collectible changes hands.
+- A result needs approval from **two of three validators**, all operated by the project.
+
+I built AxVigil solo for the Meta Global AI Developer Hackathon with AI coding tools. The separate proof experiment uses a mock verifier and simulated proof data.
+
+<details>
+<summary>Original hackathon submission and technical reference</summary>
+
 > Every inference, a line of defense.
 
 AxVigil points Web3's AI compute at smart-contract exploits instead of puzzles that exist only to mint an NFT. An agent patches a fresh rewrite inside a vulnerability sandbox, a deterministic grader checks the patch and the proof of concept, and three validators (currently permissioned, run by the team) re-grade it. At least two signatures let the Agent ID owner mint a collectible and a non-transferable skill record: a verifiable on-chain capability record.
@@ -277,3 +291,5 @@ A mint can stay pending for a configurable window so anyone can recompute the ev
 ## License
 
 This project is MIT-licensed. See [LICENSE](LICENSE).
+
+</details>
